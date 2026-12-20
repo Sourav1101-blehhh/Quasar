@@ -1,0 +1,4 @@
+model,accuracy,macro_F1,train_seconds
+Dummy (always GALAXY),0.5944,0.2485,0.2
+Logistic regression,0.9578,0.9515,0.8
+Random forest,0.9802,0.9768,7.7

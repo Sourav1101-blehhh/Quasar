@@ -1,0 +1,9 @@
+{
+  "rows_after_cleaning": 99999,
+  "test_rows": 20000,
+  "rf_accuracy": 0.9801,
+  "rf_macro_f1": 0.9768,
+  "rf_cv_macro_f1_mean": 0.9758,
+  "photometry_only_macro_f1": 0.8504,
+  "baseline_accuracy": 0.5944
+}

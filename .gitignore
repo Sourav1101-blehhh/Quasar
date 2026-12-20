@@ -1,0 +1,4 @@
+.venv/
+star_classification.csv
+outputs/*.joblib
+.ipynb_checkpoints/
